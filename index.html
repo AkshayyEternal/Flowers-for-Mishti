@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#32212e">
+  <meta name="description" content="A little bouquet, made especially for Mishti.">
+  <title>Flowers for Mishti ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="bouquet.js"></script>
+</head>
+<body>
+  <main class="gift">
+    <header class="masthead"><span class="brand"><span class="heart">♡</span> A LITTLE GIFT</span><time datetime="2027-01-01">01 JAN · 2027</time></header>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow"><span></span> A new year, in bloom</p>
+      <h1 id="title">Flowers for<br><em>Mishti.</em></h1>
+      <p class="intro-text">A little garden of wishes, wrapped with love. May your year be as lovely as the flowers you deserve.</p>
+      <button type="button" id="bloom" class="bloom" disabled><span>Make them bloom</span><span aria-hidden="true">✧</span></button>
+      <p class="note" id="bloom-status" aria-live="polite">Preparing your flowers…</p>
+    </section>
+    <section class="stage" aria-label="Interactive three-dimensional bouquet">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="glow-orbit" aria-hidden="true"></div>
+      <div class="ground" aria-hidden="true"></div>
+      <div id="scene" role="img" aria-label="Bouquet of pink roses, golden yellow tulips and lavender tied in a satin ribbon. Drag to rotate."></div>
+      <div id="scene-fallback" class="fallback" hidden><p>These flowers are for you, even when the 3D garden can't load.</p><p>♡</p><button id="retry" type="button">Try again</button></div>
+      <div class="scene-label"><span class="dot"></span><span>Drag to turn · Pinch to zoom</span></div>
+      <div class="controls" aria-label="Bouquet view controls">
+        <button id="left" type="button" title="Rotate left" aria-label="Rotate left" disabled>↶</button>
+        <button id="reset" type="button" title="Reset view" aria-label="Reset view" disabled>⌂</button>
+        <button id="right" type="button" title="Rotate right" aria-label="Rotate right" disabled>↷</button>
+        <button id="motion" type="button" title="Pause animation" aria-label="Pause animation" disabled>Ⅱ</button>
+      </div>
+    </section>
+    <aside class="tag" aria-label="Gift message">
+      <div class="tag-top"><span>TO: MISHTI</span><span>♡</span></div>
+      <p class="handwriting">Happy New Year,<br>beautiful.</p>
+      <p>May 2027 give you gentle days, endless reasons to smile, and all the little joys your heart dreams of.</p>
+      <div class="tag-bottom"><span>With love,</span><span class="signature">Akshay</span></div>
+    </aside>
+    <footer><span>Roses · Tulips · Lavender</span><a href="https://akshayyeternal.github.io/Dear-Mishtii/">Read your letter <span aria-hidden="true">↗</span></a></footer>
+  </main>
+  <noscript><p class="no-js">This bouquet needs JavaScript to bloom. Happy New Year, Mishti! ♡</p></noscript>
+</body>
+</html>
